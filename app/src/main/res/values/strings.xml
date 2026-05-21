@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Orunmila</string>
+    <string name="search_hint">Search podcasts…</string>
+    <string name="episode_count">%d episodes</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_artwork">Podcast artwork</string>
+    <string name="cd_play_pause">Play / Pause</string>
+    <string name="cd_rewind">Rewind 30 seconds</string>
+    <string name="cd_fast_forward">Fast forward 30 seconds</string>
+    <string name="cd_skip_prev">Previous episode</string>
+    <string name="cd_skip_next">Next episode</string>
+    <string name="cd_voice">Voice control</string>
+</resources>
